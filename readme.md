@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> ## ItemLocker has moved to [Codeberg](https://codeberg.org/TurboJax/ItemLocker)
+
 # ItemLocker
 ItemLocker is a configurable plugin that allows users to create "locks" that prevent players from obtaining certain items.  
 Currently, ItemLocker comes with 3 locks.
